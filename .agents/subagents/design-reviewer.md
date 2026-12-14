@@ -9,6 +9,7 @@ description: >-
   правки не вносит и возвращает перечень замечаний с уровнями критичности
   ([КРИТИЧЕСКАЯ] / [НЕДОЧЕТ] / [ПРЕДУПРЕЖДЕНИЕ]).
 mode: subagent
+model: opencode-go/claude-haiku-5-5
 tools:
   write: false
   edit: false
