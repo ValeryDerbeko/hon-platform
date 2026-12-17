@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "figma-generate-design": {
+      "source": "figma/mcp-server-guide",
+      "sourceType": "github",
+      "skillPath": "skills/figma-generate-design/SKILL.md",
+      "computedHash": "1343a562bd99a6eceb87b84937a873c8dcd72774e727f5b12f3ab4a737cbff10"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "computedHash": "665ec70f91dfe865921b3d1a0ea7411c1962a7f7e70cc60d29151fe52e8f280d"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "computedHash": "69fd8b1e1a43d0487da4a9054ddb84d92ab06443e0aa0fe4b2d88bf6c2791168"
+    }
+  }
+}
